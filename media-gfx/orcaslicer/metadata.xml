@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<upstream>
+		<remote-id type="github">OrcaSlicer/OrcaSlicer</remote-id>
+		<bugs-to>https://github.com/OrcaSlicer/OrcaSlicer/issues</bugs-to>
+	</upstream>
+	<longdescription>
+		OrcaSlicer is an open-source G-code generator for 3D printers. This package
+		links the system Boost, oneTBB, zlib, libpng, libjpeg-turbo, expat, GMP and
+		MPFR, and builds the dependencies OrcaSlicer needs at versions Gentoo does not
+		ship (its wxWidgets fork, OCCT 8, CGAL, Eigen 5, OpenCV, FFmpeg 7, Python 3.12
+		and others) into /opt/orcaslicer.
+	</longdescription>
+</pkgmetadata>
